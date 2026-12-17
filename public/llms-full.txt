@@ -25,7 +25,7 @@
 - 24/7 cover including evenings, weekends, bank holidays and overnight
 - Books appointments into Google Calendar, Outlook, Calendly, Cliniko, SimplyBook.me, Dentally, Clio, Xero Practice Manager, LEAP and most UK practice-management or booking systems
 - UK GDPR-compliant; caller-data access controls, configurable retention, DPA on request
-- Live demo: +44 7782 214455 (real UK business — service-agnostic intake configuration)
+- Live demo: +44 7782 214455 (Bolt Electrical demo site — service-agnostic intake configuration)
 - Built on Retell AI by Certified Partner Antek Automation
 - No long-term contracts
 
@@ -84,7 +84,7 @@ Other professions (therapists, plumbers, dentists, accountants, physios, general
 Pricing is bespoke per business and depends on call volume, complexity of qualification and integrations. Book a free discovery call for a clear, no-obligation quote. No long-term contracts.
 
 ### Live Demo
-- Phone: +44 7782 214455 (live AI reception agent answering for a real UK business)
+- Phone: +44 7782 214455 (AI reception agent for Bolt Electrical, a demo site for a made-up electrician)
 - Available 24/7
 - Powered by Retell AI
 
@@ -92,7 +92,7 @@ Pricing is bespoke per business and depends on call volume, complexity of qualif
 - Built for your profession — every deployment configured for the business it serves
 - Backed by Antek Automation — founded by Andy Norman, 30+ years in UK field service
 - Certified Retell AI Partner — enterprise-grade voice technology at small-business prices
-- Real proof in production — not mock-ups
+- Try it first on the Bolt Electrical demo site
 
 ### Network Sister Sites
 - Antek brand hub: https://www.antekautomation.com
