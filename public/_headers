@@ -1,0 +1,10 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(self "https://boltelectrical.uk" "https://www.antekautomation.com"), geolocation=()
+
+# keep preview copies out of search engines
+https://:worker.0xnipsta.workers.dev/*
+  X-Robots-Tag: noindex
