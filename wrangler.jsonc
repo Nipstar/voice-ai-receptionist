@@ -6,5 +6,15 @@
     "directory": "./public",
     "html_handling": "none",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "aivoiceagentreceptionist.co.uk/*",
+      "zone_name": "aivoiceagentreceptionist.co.uk"
+    },
+    {
+      "pattern": "www.aivoiceagentreceptionist.co.uk/*",
+      "zone_name": "aivoiceagentreceptionist.co.uk"
+    }
+  ]
 }
