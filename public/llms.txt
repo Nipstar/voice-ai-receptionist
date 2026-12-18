@@ -25,7 +25,7 @@
 - 24/7 cover including evenings, weekends, bank holidays and overnight
 - Books appointments into Google Calendar, Outlook, Calendly, Cliniko, SimplyBook.me, Dentally, Clio, Xero Practice Manager, LEAP and most UK practice-management or booking systems
 - UK GDPR-compliant; caller-data access controls, configurable retention, DPA on request
-- Live demo: +44 7782 214455 (real UK business — service-agnostic intake configuration)
+- Live demo: +44 7782 214455 (Bolt Electrical demo site — service-agnostic intake configuration)
 - Built on Retell AI by Certified Partner Antek Automation
 - No long-term contracts
 
